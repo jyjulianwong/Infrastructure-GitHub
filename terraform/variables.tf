@@ -20,6 +20,7 @@ variable "pages_domain_repositories" {
   description = "Repositories with a GitHub Pages site, mapped to the subdomain label (no zone suffix) each one is reachable at under var.pages_domain_zone — e.g. \"market-regime-detector\" for market-regime-detector.jyjwong.com. Scoped to the pages_domains module only; unlike branch_ruleset.tf, this is a hand-maintained list rather than a live discovery query, because not every repository has (or should have) Pages enabled. Each repository listed here must also carry a matching CNAME file in its own Pages publishing source (see that repo's PR) — this variable only creates the DNS side."
   type        = map(string)
   default = {
+    "Alaska"                                = "alaska"
     "Anon-OpenRouter-Chat"                  = "anon-openrouter-chat"
     "Blumelein-App"                         = "blumelein-app"
     "Investment-AI-Suite"                   = "investment-ai-suite"
