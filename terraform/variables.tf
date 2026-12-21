@@ -22,6 +22,7 @@ variable "pages_domain_repositories" {
   default = {
     "Alaska"                                = "alaska"
     "Anon-OpenRouter-Chat"                  = "anon-openrouter-chat"
+    "AstroLocator"                          = "astrolocator"
     "Blumelein-App"                         = "blumelein-app"
     "Investment-AI-Suite"                   = "investment-ai-suite"
     "Investment-News-Analysis-AI"           = "investment-news-analysis-ai"
