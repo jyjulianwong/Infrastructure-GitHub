@@ -33,5 +33,6 @@ variable "pages_domain_repositories" {
     "S3-Browser-TradingAgents-Funds-Runner" = "s3-browser-tradingagents-funds-runner"
     "Turtle-Quant-1"                        = "turtle-quant-1"
     "World-Take-Home-Income-Calculator"     = "world-take-home-income-calculator"
+    "Your-Animal-ID"                        = "your-animal-id"
   }
 }
